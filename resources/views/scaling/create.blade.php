@@ -547,8 +547,9 @@
                             <option value="Good" ${defaultGradeA === 'Good' ? 'selected' : ''}>Good</option>
                             <option value="Sawmill" ${defaultGradeA === 'Sawmill' ? 'selected' : ''}>Sawmill (SM)</option>
                         </select>
-                        <select class="row-len-a bg-slate-900 border border-slate-700 text-slate-200 text-xs rounded-lg px-2 py-1.5 focus:ring-1 focus:ring-amber-500 outline-none font-mono" disabled>
-                            <option value="1.3" selected>1.3m</option>
+                        <select class="row-len-a bg-slate-900 border border-slate-700 text-slate-200 text-xs rounded-lg px-2 py-1.5 focus:ring-1 focus:ring-amber-500 outline-none font-mono">
+                            <option value="1.3" ${parseFloat(defaultLengthA) === 1.3 ? 'selected' : ''}>1.3m</option>
+                            <option value="1.0" ${parseFloat(defaultLengthA) === 1.0 ? 'selected' : ''}>1.0m</option>
                         </select>
                         <div class="flex items-center gap-1">
                             <input type="number" step="1" min="1" value="${defaultDiaA}" class="row-dia-a w-14 bg-slate-900 border border-slate-700 text-slate-200 text-xs rounded-lg px-2 py-1.5 focus:ring-1 focus:ring-amber-500 outline-none font-mono text-center">
@@ -564,8 +565,9 @@
                             <option value="Good" ${defaultGradeB === 'Good' ? 'selected' : ''}>Good</option>
                             <option value="Sawmill" ${defaultGradeB === 'Sawmill' ? 'selected' : ''}>Sawmill (SM)</option>
                         </select>
-                        <select class="row-len-b bg-slate-900 border border-slate-700 text-slate-200 text-xs rounded-lg px-2 py-1.5 focus:ring-1 focus:ring-amber-500 outline-none font-mono" disabled>
-                            <option value="1.3" selected>1.3m</option>
+                        <select class="row-len-b bg-slate-900 border border-slate-700 text-slate-200 text-xs rounded-lg px-2 py-1.5 focus:ring-1 focus:ring-amber-500 outline-none font-mono">
+                            <option value="1.3" ${parseFloat(defaultLengthB) === 1.3 ? 'selected' : ''}>1.3m</option>
+                            <option value="1.0" ${parseFloat(defaultLengthB) === 1.0 ? 'selected' : ''}>1.0m</option>
                         </select>
                         <div class="flex items-center gap-1">
                             <input type="number" step="1" min="1" value="${defaultDiaB}" class="row-dia-b w-14 bg-slate-900 border border-slate-700 text-slate-200 text-xs rounded-lg px-2 py-1.5 focus:ring-1 focus:ring-amber-500 outline-none font-mono text-center">
